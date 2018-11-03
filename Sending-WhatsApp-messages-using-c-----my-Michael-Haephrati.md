@@ -1,0 +1,1 @@
+This code was created for the purpose of sending WhatsApp messages using Win32 c++ source code
